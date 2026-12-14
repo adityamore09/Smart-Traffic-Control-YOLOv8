@@ -1,0 +1,13 @@
+﻿*.exe
+*.o
+*.obj
+*.pdb
+*.dll
+*.lib
+*.zip
+edge_cpp/third_party/
+__pycache__/
+*.pyc
+snapshots/
+test3.mp4
+yolov8n.pt
