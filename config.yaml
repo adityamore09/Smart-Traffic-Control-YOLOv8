@@ -1,0 +1,23 @@
+# Configuration for Smart Traffic Control System
+
+model:
+  path: "yolov8n.pt"
+  min_width: 80
+  min_height: 80
+  confidence: 0.25
+
+video:
+  source: "test3.mp4"      # Set to 0 for webcam, or video file path
+  display_width: 1280
+  display_height: 720
+
+lines:
+  offset: 6
+  line_in_ratio: 0.625     # 62.5% of screen height
+  line_out_ratio: 0.764    # 76.4% of screen height
+
+classes:
+  car: 2
+  motorbike: 3
+  truck: 7
+  bus: 5
